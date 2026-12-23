@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lantern Drift — Night Market Grand Prix</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #0d0812;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif;
+      user-select: none;
+    }
+    #game {
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      display: block;
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.75);
+      background: #140d19;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <script src="src/core.js"></script>
+  <script src="src/track.js"></script>
+  <script src="src/scenery.js"></script>
+  <script src="src/particles.js"></script>
+  <script src="src/karts.js"></script>
+  <script src="src/ai.js"></script>
+  <script src="src/items.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/race.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/hud.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
